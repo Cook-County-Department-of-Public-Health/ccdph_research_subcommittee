@@ -121,22 +121,6 @@ library(tigris)     # counties()
 library(ggplot2)    # quick visual QA plot
 ```
 
-::: {.callout-note}
-## Why not `arcgislayers`?
-
-This pipeline deliberately does **not** use the `arcgislayers` package.
-`arcgislayers` requires `rlang >= 1.3.0`, and on systems where
-administrative policy pins `rlang` to an older version (e.g. 1.1.7),
-calling any `arcgislayers` function (even `arc_open()`) fails with
-*"namespace 'rlang' ... is already loaded, but >= 1.3.0 is required"*.
-`rlang` cannot be reloaded at a different version mid-session once another
-attached package (`dplyr`, `tidyr`, etc.) has already loaded it. All ArcGIS
-REST Feature Service access below instead goes through
-`fetch_arcgis_features()` (`httr2` + `geojsonsf`; see @sec-arcgis-helpers),
-which has no `rlang` version requirement beyond what `dplyr`/`tidyr`
-already need.
-:::
-
 ## Configure spatial engine and output paths
 
 EPA's Public Water System Service Area Boundaries dataset includes some
