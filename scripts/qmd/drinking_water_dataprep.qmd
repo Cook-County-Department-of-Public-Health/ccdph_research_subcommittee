@@ -679,7 +679,7 @@ message if it is in neither location.
 #| label: lsl-inventory-path
 
 lsl_inventory_candidates <- c(
-  file.path("data", "ServiceLineMaterialInventoryReports.csv"),
+  file.path("data/tabular/", "ServiceLineMaterialInventoryReports.csv"),
   file.path("..", "..", "data", "ServiceLineMaterialInventoryReports.csv")
 )
 
