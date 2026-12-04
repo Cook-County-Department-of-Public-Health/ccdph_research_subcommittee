@@ -33,6 +33,7 @@ Inventory per system). Re-check them if the data are refreshed before submission
 -->
 
 ```{=typst}
+#set page(numbering: none)
 // "DRAFT" watermark; delete this set rule for the final version
 #set page(background: rotate(-45deg, text(size: 110pt, weight: "bold", fill: rgb(200, 200, 200, 110))[DRAFT]))
 #align(center)[
