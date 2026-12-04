@@ -35,15 +35,15 @@ Inventory per system). Re-check them if the data are refreshed before submission
 ```{=typst}
 #set page(numbering: none)
 // "DRAFT" watermark; delete this set rule for the final version
-#set page(background: rotate(-45deg, text(size: 110pt, weight: "bold", fill: rgb(200, 200, 200, 110))[DRAFT]))
+// #set page(background: rotate(-45deg, text(size: 110pt, weight: "bold", fill: rgb(200, 200, 200, 110))[DRAFT]))
 #align(center)[
   #set par(justify: false, leading: 0.5em)
   #set text(hyphenate: false)
   #text(size: 14pt, weight: "bold")[Mapping Risk, Directing Resources: How Local Health Data Can Guide Drinking Water Investments in Suburban Cook County]
   #v(0.3em)
   #text(size: 10pt)[
-    *C. Scott Smith, PhD, AICP*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health; Adjunct Professor, DePaul University \
-    *Sierra Allen, MSOL, EdD*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health \
+    *C. Scott Smith, PhD, AICP*, Epidemiologist, Cook County Department of Public Health; DePaul University \
+    *Sierra Allen, MSOL, EdD*, Program Coordinator, Cook County Department of Public Health \
     *Kevin Dentinger, MPH, CAPM*, Grant Administration Manager, Cook County Department of Public Health \
     *Vanessa Mendoza, MPH, MSW*, Health Educator (Bilingual), Cook County Department of Public Health \
     *Felipe Tendick-Matesanz, MS*, Regional Health Officer, Cook County Department of Public Health
