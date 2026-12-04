@@ -1,5 +1,5 @@
 ---
-title: "Uneven Ground: Drinking Water, Lead Service Lines, and Equity in Suburban Cook County"
+pagetitle: "Uneven Ground: Drinking Water, Lead Service Lines, and Equity in Suburban Cook County"
 format:
   typst:
     papersize: us-letter
@@ -15,8 +15,8 @@ execute:
 Abstract/pre-proposal for the Illinois Municipal Policy Journal (IMPJ), Volume 12.
 Render with: quarto render impj_2027_abstract.qmd  (produces impj_2027_abstract.pdf)
 Format is Typst, which ships with Quarto, so no LaTeX install is needed.
-Authors and affiliations are in the raw Typst block below (the default
-Quarto Typst author layout squeezes long affiliations into narrow columns).
+The title, authors, and affiliations are in the raw Typst block below (Quarto's default
+Typst title block adds a lot of space and squeezes long affiliations into narrow columns).
 
 IMPJ call for submissions, Volume 12 (single paper abstract/proposal):
 - Due December 5, 2026. Invitations to submit full manuscripts by Dec 31, 2026;
@@ -35,20 +35,25 @@ Inventory per system). Re-check them if the data are refreshed before submission
 ```{=typst}
 #align(center)[
   #set par(justify: false, leading: 0.5em)
+  #set text(hyphenate: false)
+  #text(size: 14pt, weight: "bold")[Uneven Ground: Drinking Water, Lead Service Lines, and Equity in Suburban Cook County]
+  #v(0.3em)
   #text(size: 10pt)[
     *C. Scott Smith, PhD, AICP*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health; Adjunct Professor, DePaul University \
-    *Sierra Allen, MSOL, EdD*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health
+    *Sierra Allen, MSOL, EdD*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health \
+    *Kevin Dentinger, MPH, CAPM*, Grant Administration Manager, Cook County Department of Public Health \
+    *Vanessa Mendoza, MPH, MSW*, Health Educator (Bilingual), Cook County Department of Public Health
   ]
 ]
 #v(0.4em)
 ```
 
-**Introduction.** Illinois municipalities face their most demanding drinking water obligations in a generation. The Lead Service Line Replacement and Notification Act (415 ILCS 5/17.12) requires every community water supply to fully replace its lead service lines, with final replacement plans due April 15, 2027, while federal rules shorten replacement timelines and set new limits on PFAS ("forever chemicals"). In suburban Cook County these obligations fall on 136 separate community water systems serving about 2.27 million residents, ranging from cities of more than 80,000 people to mobile home parks, each meeting the same rules with very different staff, budgets, and water sources. This article asks whether drinking water problems, and the cost of fixing them, fall hardest on the communities least able to bear them.
+**Introduction.** Illinois municipalities face their most demanding drinking water obligations in a generation. The Lead Service Line Replacement and Notification Act (415 ILCS 5/17.12) requires every community water supply to fully replace its lead service lines, with final replacement plans due April 15, 2027, while federal rules shorten replacement timelines and set new limits on PFAS ("forever chemicals"). In suburban Cook County these obligations fall on 136 separate community water systems serving about 2.27 million residents, from cities of more than 80,000 people to mobile home parks, each with very different staff, budgets, and water sources. This article asks whether drinking water problems, and the cost of fixing them, fall hardest on the communities least able to bear them.
 
 **Research context.** The study is led by the Research Subcommittee of the Cook County Department of Public Health (CCDPH) Health Equity Committee to guide outreach, technical assistance, and lead exposure prevention. It builds on research showing that small, under-resourced systems often lack the capacity that state and federal funding programs require. It asks: (1) how drinking water service is organized across suburban Cook County; (2) where violations, lead service lines, and emerging contaminants are concentrated; and (3) whether these burdens fall disproportionately on lower-income communities and communities of color.
 
-**Data and methodology.** The analysis links four public datasets by each system's federal ID: U.S. EPA service area boundaries; EPA violation, ownership, and water source records; Illinois EPA lead service line inventories; and EPA's 2023–2025 monitoring results for PFAS and lithium, screened against federal health-based levels. For each system we measure violations per 1,000 residents and the share of service lines that are lead or may need replacement. The full article will limit violations to a recent five-year window, link service areas to Census data on income, race and ethnicity, and housing age, and compare burdens across communities while accounting for system size. All steps run in a reproducible pipeline that can be updated as new data are released.
+**Data and methodology.** The analysis links four public datasets by each system's federal ID: U.S. EPA service area boundaries; EPA violation, ownership, and water source records; Illinois EPA lead service line inventories; and EPA's 2023–2025 monitoring results for PFAS and lithium, screened against federal health-based levels. For each system we measure violations per 1,000 residents and the share of service lines that are lead or may need replacement. The full article will limit violations to a recent five-year window, link service areas to Census data on income, race and ethnicity, and housing age, and compare burdens across communities while accounting for system size. All steps run in a reproducible pipeline that can be updated with new data.
 
-**Preliminary findings.** Initial results suggest burdens are uneven. CCDPH-area systems have about 7,900 recorded violations, roughly 1,500 of them health-based, concentrated in a few mostly south suburban systems. The 16 systems relying on groundwater serve about 4% of residents but account for about a quarter of violations, and the smallest systems have the highest rates per resident. About 16% of service lines are known to be lead and about 35% may need replacement, with five communities holding nearly 40% of known lead lines. These figures are preliminary.
+**Preliminary findings.** CCDPH-area systems have about 7,900 recorded violations, roughly 1,500 of them health-based, concentrated in a few mostly south suburban systems. The 16 systems relying on groundwater serve about 4% of residents but account for about a quarter of violations, and the smallest systems have the highest rates per resident. About 16% of service lines are known to be lead and about 35% may need replacement, with five communities holding nearly 40% of known lead lines. These figures are preliminary.
 
 **Policy relevance.** The article will offer practical, nonpartisan conclusions for municipal leaders and legislators: which systems are most likely to struggle with replacement mandates, how state lead line and PFAS funding could be targeted by need rather than by capacity to apply, where regional partnerships could help small systems, and how better inventory data would improve planning.
