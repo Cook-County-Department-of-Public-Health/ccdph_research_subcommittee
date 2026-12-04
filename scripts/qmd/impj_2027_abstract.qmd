@@ -1,5 +1,5 @@
 ---
-pagetitle: "Putting Resources Where the Risk Is: Using Data to Prioritize Drinking Water Investments in Suburban Cook County"
+pagetitle: "Mapping Risk, Directing Resources: How Local Health Data Can Guide Drinking Water Investments in Suburban Cook County"
 format:
   typst:
     papersize: us-letter
