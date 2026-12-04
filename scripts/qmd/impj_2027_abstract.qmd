@@ -1,9 +1,5 @@
 ---
 title: "Uneven Ground: Drinking Water, Lead Service Lines, and Equity in Suburban Cook County"
-author:
-  - name: "[Author Name(s)]"
-    affiliations:
-      - name: "Research Subcommittee, Health Equity Committee, Cook County Department of Public Health"
 format:
   typst:
     papersize: us-letter
@@ -18,8 +14,9 @@ execute:
 <!--
 Abstract/pre-proposal for the Illinois Municipal Policy Journal (IMPJ), Volume 12.
 Render with: quarto render impj_2027_abstract.qmd  (produces impj_2027_abstract.pdf)
-TODO: replace "[Author Name(s)]" in the YAML header before submitting.
 Format is Typst, which ships with Quarto, so no LaTeX install is needed.
+Authors and affiliations are in the raw Typst block below (the default
+Quarto Typst author layout squeezes long affiliations into narrow columns).
 
 IMPJ call for submissions, Volume 12 (single paper abstract/proposal):
 - Due December 5, 2026. Invitations to submit full manuscripts by Dec 31, 2026;
@@ -34,6 +31,17 @@ All figures below come from the preliminary analysis in drinking_water.qmd
 (May 2026 SDWA quarterly snapshot; most recent IEPA Service Line Material
 Inventory per system). Re-check them if the data are refreshed before submission.
 -->
+
+```{=typst}
+#align(center)[
+  #set par(justify: false, leading: 0.5em)
+  #text(size: 10pt)[
+    *C. Scott Smith, PhD, AICP*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health; Adjunct Professor, DePaul University \
+    *Sierra Allen, MSOL, EdD*, Program Coordinator, Epidemiology Unit, Cook County Department of Public Health
+  ]
+]
+#v(0.4em)
+```
 
 **Introduction.** Illinois municipalities face their most demanding drinking water obligations in a generation. The Lead Service Line Replacement and Notification Act (415 ILCS 5/17.12) requires every community water supply to fully replace its lead service lines, with final replacement plans due April 15, 2027, while federal rules shorten replacement timelines and set new limits on PFAS ("forever chemicals"). In suburban Cook County these obligations fall on 136 separate community water systems serving about 2.27 million residents, ranging from cities of more than 80,000 people to mobile home parks, each meeting the same rules with very different staff, budgets, and water sources. This article asks whether drinking water problems, and the cost of fixing them, fall hardest on the communities least able to bear them.
 
